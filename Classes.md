@@ -1,4 +1,4 @@
-# Classes
+# Configuration
 This is the layout of each class file you make.
 - Attribute Stats are vanilla attribute modifiers.
 - Spell Names are what spells to run when activating the passive.
