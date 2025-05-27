@@ -10,4 +10,4 @@ _This plugin allows server owners and plugin developers to create their races an
 ### Items
 ### Races
 ### Classes
-### Spells
+### [Spells](https://github.com/RFSMassacre/HeavenRPG/wiki/Spells)
