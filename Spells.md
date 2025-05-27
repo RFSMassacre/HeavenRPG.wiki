@@ -4,6 +4,7 @@ _These spells cannot be used directly. Use an implemented spell because this can
 ## Base Spell
 All spells include these options. You can add these to any spell config, which should take effect when loading the spells again.
 ```YAML
+!!com.github.rfsmassacre.heavenrpg.spells.Spell
 beneficial: false
 bindable: true
 cooldown: 0
@@ -21,6 +22,7 @@ levelMessage: "&f{spell}&r &crequires you to be &eLVL {level}&c!"
 ## Buff Spell
 This is for spells that have a duration of how long they should last and whether you can turn them off early.
 ```YAML
+!!com.github.rfsmassacre.heavenrpg.spells.BuffSpell
 duration: 1
 effectInterval: 20
 toggle: false
