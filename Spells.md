@@ -29,10 +29,20 @@ toggle: false
 ## Usable Spells
 When using these spells, use the tag provided below on the first line.
 
+### Passive Spell
+`!!com.github.rfsmassacre.heavenrpg.spells.PassiveSpell`
+
+This spell is used to run other spells on a timer. Whatever type of filtering you need is done within the inner spells themselves that are written into the file. If they cannot cast an inner spell, then it fails to continue down the list.
+```YAML
+interval: 20
+spellNames:
+  - "ExampleSpell"
+```
+
 ### Potion Spell
 `!!com.github.rfsmassacre.heavenrpg.spells.PotionSpell`
 
-This spell gives a specific potion effect with a random amplify and duration between the minimum and maximum. You can set this to be the same number if you want a specific number rather than a random one.
+This spell gives a specific potion effect with a random amplification and duration between the minimum and maximum. You can set this to be the same number if you want a specific number rather than a random one.
 
 When setting a value to `potionTypeName` of a potion effect that exists in Minecraft, it will use that. If not, it uses whatever value is given in `potionCategoryName`. If that isn't set either, then it will not filter any potion effects when randomly selecting one.
 
