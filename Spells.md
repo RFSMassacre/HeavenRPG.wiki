@@ -26,7 +26,7 @@ effectInterval: 20
 toggle: false
 ```
 
-# Usable Spells
+# Implemented Spells
 When using these spells, use the tag provided below on the first line.
 
 ## Passive Spell
