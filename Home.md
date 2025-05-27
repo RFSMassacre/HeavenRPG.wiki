@@ -9,7 +9,7 @@ Use this table of contents to quickly navigate to parts of the wiki you want to 
 ### Admin Commands
 
 ## Configuration
-### Items
+### [Items](https://github.com/RFSMassacre/HeavenRPG/wiki/Items)
 ### [Races](https://github.com/RFSMassacre/HeavenRPG/wiki/Races)
 ### [Classes](https://github.com/RFSMassacre/HeavenRPG/wiki/Classes)
 ### [Spells](https://github.com/RFSMassacre/HeavenRPG/wiki/Spells)
