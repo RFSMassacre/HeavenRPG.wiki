@@ -11,5 +11,5 @@ Use this table of contents to quickly navigate to parts of the wiki you want to 
 ## Configuration
 ### Items
 ### [Races](https://github.com/RFSMassacre/HeavenRPG/wiki/Races)
-### Classes
+### [Classes](https://github.com/RFSMassacre/HeavenRPG/wiki/Classes)
 ### [Spells](https://github.com/RFSMassacre/HeavenRPG/wiki/Spells)
