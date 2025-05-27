@@ -8,6 +8,6 @@ _This plugin allows server owners and plugin developers to create their races an
 
 ## Configuration
 ### Items
-### Races
+### [Races](https://github.com/RFSMassacre/HeavenRPG/wiki/Races)
 ### Classes
 ### [Spells](https://github.com/RFSMassacre/HeavenRPG/wiki/Spells)
