@@ -19,6 +19,7 @@ levelMessage: "&f{spell}&r &crequires you to be &eLVL {level}&c!"
 ```
 
 ## Buff Spell
+This is for spells that have a duration of how long they should last and whether you can turn them off early.
 ```YAML
 duration: 1
 effectInterval: 20
