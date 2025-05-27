@@ -5,7 +5,7 @@ _This plugin allows server owners and plugin developers to create their races an
 Use this table of contents to quickly navigate to parts of the wiki you want to find.
 
 ## Commands
-### Player Commands
+### [Player Commands](https://github.com/RFSMassacre/HeavenRPG/wiki/Player-Commands)
 ### Admin Commands
 
 ## Configuration
