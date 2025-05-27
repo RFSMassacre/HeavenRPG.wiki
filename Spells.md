@@ -53,6 +53,6 @@ durationMax: 6000
 durationMin: 3000
 potionTypeName: null
 potionCategoryName: BENEFICIAL
-potionReceived: '&f{sender}&e has given you &b{potion} {amplify}&e!'
-potionSent: '&7You gave &f{target}&7 &b{potion} {amplify}&7!'
+potionReceived: "&f{sender}&e has given you &b{potion} {amplify}&e!"
+potionSent: "&7You gave &f{target}&7 &b{potion} {amplify}&7!"
 ```
