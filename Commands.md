@@ -4,7 +4,9 @@ All commands will autocomplete to what available options you have. This should m
 ## Player Commands
 ### Keybind Command
 Remember that these spells only trigger when holding your class's cast item set in the class configuration.
-- `/keybind <keybind> <spell>` Set a spell to a specific keybind.
+- `/keybind <keybind> <spell>` 
+  - **Description**: Set a spell to a specific keybind.
+  - **Permission**: `heavenrpg.keybind`
 
 #### Keybinds
 - `DROP` Triggers when dropping an item.
@@ -16,7 +18,15 @@ Remember that these spells only trigger when holding your class's cast item set 
 ## Admin Commands
 **Do not give these commands out to any normal player.**
 ### HeavenRPG Command
-- `/heavenrpg reload` Reloads the config files.
-- `/heavenrpg item <item>` Spawns in any custom item by this plugin.
-- `/heavenrpg race <race> [player]` Change you (or another player) into a specific race.
-- `/heavenrpg class <class> [class]` Change you (or another player) into a specific class.
+- `/heavenrpg reload` 
+  - **Description**: Reloads the config files.
+  - **Permission**: `heavenrpg.heavenrpg.reload`
+- `/heavenrpg item <item>` 
+  - **Description**: Spawns any custom item by this plugin.
+  - **Permission**: `heavenrpg.heavenrpg.item`
+- `/heavenrpg race <race> [player]` 
+  - **Description**: Change you (or another player) into a specific race.
+  - **Permission**: `heavenrpg.heavenrpg.race`
+- `/heavenrpg class <class> [class]` 
+  - **Description**: Change you (or another player) into a specific class.
+  - **Permission**: `heavenrpg.heavenrpg.class`
