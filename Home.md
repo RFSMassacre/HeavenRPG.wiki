@@ -2,6 +2,8 @@
 # HeavenRPG Wiki
 _This plugin allows server owners and plugin developers to create their races and classes with spells underneath this framework._
 
+Use this table of contents to quickly navigate to parts of the wiki you want to find.
+
 ## Commands
 ### Player Commands
 ### Admin Commands
