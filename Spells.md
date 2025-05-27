@@ -1,8 +1,7 @@
-# Spells
-## Abstract Spells
+# Abstract Spells
 _These spells cannot be used directly. Use an implemented spell because this cannot be instantiated!_
 
-### Base Spell
+## Base Spell
 All spells include these options. You can add these to any spell config, which should take effect when loading the spells again.
 ```YAML
 beneficial: false
@@ -19,17 +18,17 @@ cooldownMessage: "&f{spell}&r &cis on cooldown! &4(&e{time}&4)"
 levelMessage: "&f{spell}&r &crequires you to be &eLVL {level}&c!"
 ```
 
-### Buff Spell
+## Buff Spell
 ```YAML
 duration: 1
 effectInterval: 20
 toggle: false
 ```
 
-## Usable Spells
+# Usable Spells
 When using these spells, use the tag provided below on the first line.
 
-### Passive Spell
+## Passive Spell
 `!!com.github.rfsmassacre.heavenrpg.spells.PassiveSpell`
 
 This spell is used to run other spells on a timer. Whatever type of filtering you need is done within the inner spells themselves that are written into the file. If they cannot cast an inner spell, then it fails to continue down the list.
@@ -39,7 +38,7 @@ spellNames:
   - "ExampleSpell"
 ```
 
-### Potion Spell
+## Potion Spell
 `!!com.github.rfsmassacre.heavenrpg.spells.PotionSpell`
 
 This spell gives a specific potion effect with a random amplification and duration between the minimum and maximum. You can set this to be the same number if you want a specific number rather than a random one.
