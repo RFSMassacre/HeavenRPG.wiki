@@ -14,6 +14,7 @@ Remember that these spells only trigger when holding your class's cast item set 
 - `SNEAK` Trigger when sneaking.
 
 ## Admin Commands
+**Do not give these commands out to any normal player.**
 ### HeavenRPG Command
 - `/heavenrpg reload` Reloads the config files.
 - `/heavenrpg item <item>` Spawns in any custom item by this plugin.
