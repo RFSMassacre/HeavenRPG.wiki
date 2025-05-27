@@ -6,7 +6,7 @@ Use this table of contents to quickly navigate to parts of the wiki you want to 
 
 ## Commands
 ### [Player Commands](https://github.com/RFSMassacre/HeavenRPG/wiki/Player-Commands)
-### Admin Commands
+### [Admin Commands](https://github.com/RFSMassacre/HeavenRPG/wiki/Commands#heavenrpg-command)
 
 ## Configuration
 ### [Items](https://github.com/RFSMassacre/HeavenRPG/wiki/Items)
