@@ -1,23 +1,22 @@
-# Commands
-All commands will autocomplete to what available options you have. This should make it easier for both the player and the admins to use.
+_All commands will autocomplete to what available options you have. This should make it easier for both the player and the admins to use._
 
-## Player Commands
-### Keybind Command
+# Player Commands
+## Keybind Command
 Remember that these spells only trigger when holding your class's cast item set in the class configuration.
 - `/keybind <keybind> <spell>` 
   - **Description**: Set a spell to a specific keybind.
   - **Permission**: `heavenrpg.keybind`
 
-#### Keybinds
+### Keybinds
 - `DROP` Triggers when dropping an item.
 - `SWAP` Triggers when swapping an item to your offhand and vice versa.
 - `LEFT_CLICK` Triggers when attacking.
 - `RIGHT_CLICK` Triggers when interacting.
 - `SNEAK` Trigger when sneaking.
 
-## Admin Commands
+# Admin Commands
 **Do not give these commands out to any normal player.**
-### HeavenRPG Command
+## HeavenRPG Command
 - `/heavenrpg reload` 
   - **Description**: Reloads the config files.
   - **Permission**: `heavenrpg.heavenrpg.reload`
