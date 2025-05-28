@@ -5,27 +5,27 @@ _These spells cannot be used directly. Use an implemented spell because this can
 All spells include these options. You can add these to any spell config, which should take effect when loading the spells again.
 ```YAML
 !!com.github.rfsmassacre.heavenrpg.spells.Spell
-# Whether the spell can target allies if true or target enemies if false.
+# Whether the spell can target allies if true or target enemies if false. (Booelan)
 beneficial: false
-# Whether you can keybind this spell.
+# Whether you can keybind this spell. (Boolena)
 bindable: true
-# Determines how many milliseconds until you can use this spell again.
-cooldown: 0
-# Radius from the center point of the cursor to count as targetting an entity or block.
-dot: 0.2
-# Determines how far this spell can target.
+# Determines how many milliseconds until you can use this spell again. (Long)
+cooldown: 0 
+# Radius from the center point of the cursor to count as targetting an entity or block. (Double)
+dot: 0.2 
+# Determines how far this spell can target. (Double)
 range: 0.0
-# Minimum required level.
+# Minimum required level. (Integer)
 level: 0
-# Whether it should target the caster. (If true, makes range useless.)
+# Whether it should target the caster. If true, it disables range checks. (Boolean)
 targetSelf: false
-# Internal name of spell.
+# Internal name of spell. (String)
 internalName: BaseSpell
-# Formatted name of spell.
+# Formatted name of spell. (String)
 displayName: "&fBase Spell"
-# Action message for when spell is on cooldown.
+# Action message for when spell is on cooldown. (String)
 cooldownMessage: "&f{spell}&r &cis on cooldown! &4(&e{time}&4)"
-# Action message for when the caster is underleveled for this spell.
+# Action message for when the caster is underleveled for this spell. (String)
 levelMessage: "&f{spell}&r &crequires you to be &eLVL {level}&c!"
 ```
 
@@ -33,11 +33,11 @@ levelMessage: "&f{spell}&r &crequires you to be &eLVL {level}&c!"
 This is for spells that have a duration of how long they should last and whether you can turn them off early.
 ```YAML
 !!com.github.rfsmassacre.heavenrpg.spells.BuffSpell
-# Determines how long this buff lasts in milliseconds.
+# Determines how long this buff lasts in milliseconds. (Long)
 duration: 1
-# Determines how often the effect plays.
+# Determines how often the effect plays. (Long)
 effectInterval: 20
-# Determines if you can toggle this buff off early.
+# Determines if you can toggle this buff off early. (Boolean)
 toggle: false
 ```
 
