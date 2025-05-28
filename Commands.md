@@ -12,7 +12,7 @@ Remember that these spells only trigger when holding your class's cast item set 
 - `SWAP` Triggers when swapping an item to your offhand and vice versa.
 - `LEFT_CLICK` Triggers when attacking.
 - `RIGHT_CLICK` Triggers when interacting.
-- `SNEAK` Trigger when sneaking.
+- `SNEAK` Triggers when sneaking.
 
 # Admin Commands
 **Do not give these commands out to any normal player.**
