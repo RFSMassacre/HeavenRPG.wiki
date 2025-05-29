@@ -20,7 +20,7 @@ damageModifiers:
 displayName: '&fExample Race'
 # The internal name of the race.
 name: ExampleRace
-# List of spells that this race can use/
+# List of spells that this race can use.
 spellNames:
   - ExampleSpell
 ```
